@@ -1,0 +1,12 @@
+# Obsidian workspace files (device-specific)
+.obsidian/workspace*.json
+.obsidian/cache
+
+# Trash
+.trash/
+
+# macOS
+.DS_Store
+
+# Thumbnails
+._*
